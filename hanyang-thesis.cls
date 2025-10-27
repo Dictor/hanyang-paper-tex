@@ -23,6 +23,7 @@
 \RequirePackage{booktabs}
 \RequirePackage{amsmath}
 \RequirePackage{caption}
+\RequirePackage{abstract}
 
 % Settings from main.tex preamble
 
@@ -34,6 +35,7 @@
 % - 글씨체 및 크기
 % * 큰 제 목 - 16point (명조, 신명조, 바탕체, 굴림체 중 사용), 진하게
 \sectionfont{\fontsize{16}{19}\selectfont}
+\renewcommand{\abstractnamefont}{\normalfont\bfseries\fontsize{16}{19}\selectfont}
 % * 중간제목 - 13point (명조, 신명조, 바탕체, 굴림체 중 사용), 진하게
 \subsectionfont{\fontsize{13}{16}\selectfont}
 
@@ -52,7 +54,7 @@
 \renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
 \renewcommand{\cftsecfont}{\bfseries}
 \renewcommand{\cftsecpagefont}{\normalfont}
-renewcommand{\cftsecpresnum}{제}
+\renewcommand{\cftsecpresnum}{제}
 \renewcommand{\cftsecaftersnum}{장}
 \renewcommand{\cftsecnumwidth}{4em}
 \renewcommand{\cftsecindent}{1.5em}
@@ -60,7 +62,8 @@ renewcommand{\cftsecpresnum}{제}
 \renewcommand{\cftsubsecindent}{2.5em}
 
 % 양식 5) 국문 요지
-\renewcommand{\abstractname}{}
+\renewcommand{\abstractname}{국문요지}
+
 
 % 참고 자료
 \renewcommand{\refname}{\centering 참고문헌}
