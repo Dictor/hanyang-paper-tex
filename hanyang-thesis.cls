@@ -62,7 +62,7 @@
 \renewcommand{\cftsubsecindent}{2.5em}
 
 % 양식 5) 국문 요지
-\renewcommand{\abstractname}{국문요지}
+\renewcommand{\abstractname}{}
 
 
 % 참고 자료
